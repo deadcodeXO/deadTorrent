@@ -1,0 +1,12 @@
+Third-party data notices
+
+DB-IP Lite, IP to City Lite and IP to Country Lite, release 2026-11
+Copyright DB-IP.com. Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+Sources: https://db-ip.com/db/lite.php and https://db-ip.com/db/download/ip-to-city-lite
+The application displays a DB-IP attribution link in the peer map panel. The database archives are embedded in the portable executable; the city database is unpacked to the application's data directory for memory-mapped local queries.
+
+Natural Earth country label points and country boundaries metadata
+Natural Earth geospatial data is public domain. Source: https://www.naturalearthdata.com/
+Country display names and continent assignments are adapted from the countries-list dataset by Annexare Studio, licensed under MIT. See LICENSE-countries-list.txt.
+
+No peer IP address is sent to a geolocation lookup service. OpenStreetMap map tiles are fetched separately for the map background and require an internet connection.
